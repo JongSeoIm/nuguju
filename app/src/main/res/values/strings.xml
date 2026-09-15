@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NUGUJU</string>
+
+    <string-array name="menu_tabs">
+        <item>커피</item>
+        <item>음료</item>
+        <item>차</item>
+        <item>디저트</item>
+    </string-array>
+
+    <string name="brand_name_spaced" translatable="false">N U G U J U</string>
+    <string name="touch_to_start">화면을 터치해 주세요</string>
+    <string name="clear_all">전체 삭제</string>
+    <string name="total_price">총 금액</string>
+    <string name="pay">결제\n하기</string>
+    <string name="cancel">취소</string>
+    <string name="next">다음</string>
+    <string name="add_to_cart">주문담기</string>
+    <string name="product_name">상품명</string>
+    <string name="quantity">수량</string>
+    <string name="price">가격</string>
+    <string name="total_quantity">총 수량</string>
+    <string name="payment_amount">결제금액</string>
+    <string name="order_review_title">주문정보를 확인해 주세요</string>
+    <string name="option_dialog_title">선택하신 상품의 옵션을 선택해 주세요</string>
+    <string name="temperature_title">뜨거운 (HOT) / 차가운 (ICE)</string>
+    <string name="option_hot">뜨거운 (HOT)</string>
+    <string name="option_ice">차가운 (ICE)</string>
+    <string name="strength_title">농도 (단일 선택)</string>
+    <string name="strength_basic">기본</string>
+    <string name="strength_light">연하게</string>
+    <string name="add_one_shot">샷 추가</string>
+    <string name="add_two_shots">2샷 추가</string>
+    <string name="shot_option">샷 추가</string>
+    <string name="temperature_option">HOT / ICE</string>
+    <string name="select_dining_title">장소를 선택해 주세요</string>
+    <string name="dine_in">매장</string>
+    <string name="take_out">포장</string>
+    <string name="card_payment">카드 결제</string>
+    <string name="insert_card">카드 단말기에 신용카드 또는 체크카드를 넣어 주세요.</string>
+    <string name="total_payment_amount">총 결제금액</string>
+    <string name="installment_months">할부개월</string>
+    <string name="lump_sum">일시불</string>
+    <string name="card_number">카드번호</string>
+    <string name="masked_card_number" translatable="false">****-****-****-****</string>
+    <string name="request_approval">승인 요청</string>
+    <string name="payment_complete">결제가 완료되었습니다.</string>
+    <string name="thank_you">이용해 주셔서 감사합니다.</string>
+    <string name="completion_auto_close">결제 완료 화면은 잠시 후 자동으로 닫힙니다.</string>
+
+    <string name="cart_cleared">주문이 전체 삭제되었습니다.</string>
+    <string name="select_menu_first">메뉴를 선택해 주세요.</string>
+    <string name="select_options_first">온도와 농도 옵션을 선택해 주세요.</string>
+    <string name="select_dining_option">장소를 선택해 주세요.</string>
+    <string name="content_description_home">처음 화면으로 이동</string>
+    <string name="content_description_pay">결제하기</string>
+    <string name="content_description_remove_item">장바구니에서 메뉴 삭제</string>
+    <string name="content_description_decrease_quantity">수량 줄이기</string>
+    <string name="content_description_increase_quantity">수량 늘리기</string>
+
+    <string name="menu_americano">아메리카노</string>
+    <string name="menu_cafe_latte">커피 라떼</string>
+    <string name="menu_cappuccino">카푸치노</string>
+    <string name="menu_caramel_macchiato">카라멜 마끼야또</string>
+    <string name="menu_chamomile">캐모마일</string>
+    <string name="menu_yuja_hibiscus">유자히비스커스</string>
+    <string name="menu_honey_lemon_tea">허니 레몬티</string>
+    <string name="menu_grapefruit_tea">자몽티</string>
+    <string name="menu_grapefruit_juice">자몽 주스</string>
+    <string name="menu_peach_juice">복숭아 주스</string>
+    <string name="menu_green_grape_juice">청포도 주스</string>
+    <string name="menu_plum_mojito">플럼 모히또</string>
+    <string name="menu_mushroom_soup_bowl">양송이 스프볼</string>
+    <string name="menu_cream_croffle">크림 크러플</string>
+    <string name="menu_castella">카스테라</string>
+    <string name="menu_mango_bingsu">망고 빙수</string>
+    <string name="menu_unavailable">-</string>
+
+    <string name="currency_won">원</string>
+    <string name="quantity_suffix"> 개</string>
+    <string name="currency_suffix"> 원</string>
+    <string name="plus_sign">+</string>
+    <string name="plus_prefix">+ </string>
+    <string name="value_zero" translatable="false">0</string>
+    <string name="value_one" translatable="false">1</string>
+    <string name="value_five" translatable="false">5</string>
+    <string name="price_100" translatable="false">100</string>
+    <string name="price_500" translatable="false">500</string>
+    <string name="price_1000" translatable="false">1000</string>
+    <string name="price_1500" translatable="false">1500</string>
+    <string name="price_2000" translatable="false">2000</string>
+    <string name="price_3000" translatable="false">3000</string>
+    <string name="price_3500" translatable="false">3500</string>
+    <string name="price_3800" translatable="false">3800</string>
+    <string name="price_4500" translatable="false">4500</string>
+</resources>
