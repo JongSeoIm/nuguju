@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/XML-005FAD?style=flat-square" alt="Android XML">
   <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17">
+  <a href="https://github.com/JongSeoIm/DSC_NUGUJU/actions/workflows/android-ci.yml"><img src="https://github.com/JongSeoIm/DSC_NUGUJU/actions/workflows/android-ci.yml/badge.svg" alt="Android CI"></a>
 </p>
 
 이 프로젝트는 충남대학교가 총괄대학으로 참여한 대전·세종·충남 지역혁신플랫폼의 **2024 DSC 공유대학 지역리빙랩 지원사업**에서 건양대학교 팀 프로젝트로 수행했습니다.
