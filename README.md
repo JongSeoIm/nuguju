@@ -28,6 +28,8 @@
 
 화면 코드는 `ui`, 메뉴 원본 데이터는 `data`, 주문 규칙과 장바구니 상태는 `domain`으로 분리했습니다. `MainActivity`가 주문 세션 하나의 장바구니를 소유하며, 메뉴 화면과 결제 DialogFragment는 `OrderHost` 인터페이스를 통해서만 상태를 변경합니다. 화면을 닫거나 앱을 종료하면 장바구니도 초기화됩니다.
 
+구체적인 단계별 상태 변경과 구조 선택의 근거는 [주문 흐름과 설계 판단](docs/architecture.md)에 정리했습니다.
+
 | 구성 요소 | 실제 역할 | 코드 근거 |
 | --- | --- | --- |
 | 시작·메뉴 화면 | 시작 화면 진입, 카테고리 전환과 장바구니 표시 | [`HomeActivity.kt`](app/src/main/java/com/nuguju/kiosk/ui/home/HomeActivity.kt), [`MainActivity.kt`](app/src/main/java/com/nuguju/kiosk/ui/order/MainActivity.kt) |
