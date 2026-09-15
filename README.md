@@ -107,7 +107,7 @@ Windows에서는 다음 명령으로 단위 테스트를 실행합니다.
 ### 검증 결과
 
 - JDK 17과 Android SDK Platform 33에서 `testDebugUnitTest`, `assembleDebug`, `lintDebug` 실행 완료
-- 금액 계산과 장바구니 상태 단위 테스트 7개 통과
+- 금액 계산과 장바구니 상태 단위 테스트 13개 통과
 - Android Lint 오류 0건, 비차단 경고 38건
 - Android 기기·에뮬레이터 화면 실행은 검증 범위에서 제외
 

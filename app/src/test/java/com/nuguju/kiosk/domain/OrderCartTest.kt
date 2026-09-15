@@ -29,6 +29,70 @@ class OrderCartTest {
     }
 
     @Test
+    fun increaseUpdatesOnlyTheMatchingLine() {
+        val cart = OrderCart()
+        cart.add(menuItem("americano"), TemperatureOption.HOT, StrengthOption.BASIC)
+        cart.add(menuItem("cafe-latte"), TemperatureOption.ICE, StrengthOption.LIGHT)
+        val firstLineId = cart.snapshot().first().lineId
+
+        cart.increase(firstLineId)
+
+        assertEquals(listOf(2, 1), cart.snapshot().map(CartLine::quantity))
+    }
+
+    @Test
+    fun decreaseKeepsALineWhenQuantityRemains() {
+        val cart = OrderCart()
+        cart.add(menuItem(), TemperatureOption.HOT, StrengthOption.BASIC)
+        val lineId = cart.snapshot().single().lineId
+        cart.increase(lineId)
+
+        cart.decrease(lineId)
+
+        assertEquals(1, cart.snapshot().single().quantity)
+    }
+
+    @Test
+    fun clearRemovesEveryLine() {
+        val cart = OrderCart()
+        cart.add(menuItem("americano"), TemperatureOption.HOT, StrengthOption.BASIC)
+        cart.add(menuItem("cafe-latte"), TemperatureOption.ICE, StrengthOption.EXTRA_SHOT)
+
+        cart.clear()
+
+        assertTrue(cart.snapshot().isEmpty())
+    }
+
+    @Test
+    fun unknownLineOperationsLeaveTheCartUnchanged() {
+        val cart = OrderCart()
+        cart.add(menuItem(), TemperatureOption.ICE, StrengthOption.LIGHT)
+        val before = cart.snapshot()
+
+        cart.increase(999L)
+        cart.decrease(999L)
+        cart.remove(999L)
+
+        assertEquals(before, cart.snapshot())
+    }
+
+    @Test
+    fun sameMenuWithDifferentOptionsCreatesSeparateLines() {
+        val cart = OrderCart()
+        val item = menuItem()
+
+        cart.add(item, TemperatureOption.HOT, StrengthOption.BASIC)
+        cart.add(item, TemperatureOption.ICE, StrengthOption.EXTRA_SHOT)
+
+        val lines = cart.snapshot()
+        assertEquals(2, lines.size)
+        assertEquals(TemperatureOption.HOT, lines[0].temperature)
+        assertEquals(StrengthOption.BASIC, lines[0].strength)
+        assertEquals(TemperatureOption.ICE, lines[1].temperature)
+        assertEquals(StrengthOption.EXTRA_SHOT, lines[1].strength)
+    }
+
+    @Test
     fun snapshotCannotMutateInternalState() {
         val cart = OrderCart()
         cart.add(menuItem(), null, null)
@@ -40,8 +104,8 @@ class OrderCartTest {
         assertTrue(cart.snapshot().isEmpty())
     }
 
-    private fun menuItem() = MenuItem(
-        id = "test-menu",
+    private fun menuItem(id: String = "test-menu") = MenuItem(
+        id = id,
         nameResource = 0,
         price = 2_000,
         imageResource = 0,
