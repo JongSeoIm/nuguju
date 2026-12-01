@@ -7,15 +7,15 @@
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/XML-005FAD?style=flat-square" alt="Android XML">
   <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17">
-  <a href="https://github.com/JongSeoIm/DSC_NUGUJU/actions/workflows/android-ci.yml"><img src="https://github.com/JongSeoIm/DSC_NUGUJU/actions/workflows/android-ci.yml/badge.svg" alt="Android CI"></a>
+  <a href="https://github.com/JongSeoIm/nuguju/actions/workflows/android-ci.yml"><img src="https://github.com/JongSeoIm/nuguju/actions/workflows/android-ci.yml/badge.svg" alt="Android CI"></a>
 </p>
-
-이 프로젝트는 충남대학교가 총괄대학으로 참여한 대전·세종·충남 지역혁신플랫폼의 **2024 DSC 공유대학 지역리빙랩 지원사업**에서 건양대학교 팀 프로젝트로 수행했습니다.
 
 - 진행 기간: 2024.05–2024.07
 - 참여 인원: 6명
 
 ## 문제와 목적
+
+이 프로젝트는 충남대학교가 총괄대학으로 참여한 대전·세종·충남 지역혁신플랫폼의 **2024 DSC 공유대학 지역리빙랩 지원사업**에서 건양대학교 팀 프로젝트로 수행했습니다.
 
 키오스크는 한 화면에 많은 메뉴와 옵션을 제시하기 때문에 디지털 기기에 익숙하지 않은 사용자가 주문 순서를 파악하기 어렵습니다. NUGUJU는 큰 선택 영역과 단계별 화면을 이용해 다음 주문 흐름을 명확하게 전달하는 것을 목표로 했습니다.
 
@@ -31,25 +31,41 @@
 
 구체적인 단계별 상태 변경과 구조 선택의 근거는 [주문 흐름과 설계 판단](docs/architecture.md)에 정리했습니다.
 
-| 구성 요소 | 실제 역할 | 코드 근거 |
-| --- | --- | --- |
-| 시작·메뉴 화면 | 시작 화면 진입, 카테고리 전환과 장바구니 표시 | [`HomeActivity.kt`](app/src/main/java/com/nuguju/kiosk/ui/home/HomeActivity.kt), [`MainActivity.kt`](app/src/main/java/com/nuguju/kiosk/ui/order/MainActivity.kt) |
-| 메뉴 데이터 | 메뉴명, 가격, 카테고리와 공개용 이미지 리소스 관리 | [`MenuCatalog.kt`](app/src/main/java/com/nuguju/kiosk/data/MenuCatalog.kt) |
-| 메뉴 탐색 | 공통 메뉴 화면과 카테고리별 카드 연결 | [`MenuPageFragment.kt`](app/src/main/java/com/nuguju/kiosk/ui/menu/MenuPageFragment.kt) |
-| 장바구니·금액 | 장바구니 상태 변경과 금액 계산 | [`OrderCart.kt`](app/src/main/java/com/nuguju/kiosk/domain/OrderCart.kt), [`OrderPricing.kt`](app/src/main/java/com/nuguju/kiosk/domain/OrderPricing.kt) |
-| 주문·결제 흐름 | 옵션 검증, 주문 확인, 이용 장소와 카드 결제 UI 연결 | [`MenuOptionDialogFragment.kt`](app/src/main/java/com/nuguju/kiosk/ui/checkout/MenuOptionDialogFragment.kt), [`OrderSummaryDialogFragment.kt`](app/src/main/java/com/nuguju/kiosk/ui/checkout/OrderSummaryDialogFragment.kt), [`CardPaymentDialogFragment.kt`](app/src/main/java/com/nuguju/kiosk/ui/checkout/CardPaymentDialogFragment.kt) |
+<table align="center">
+  <thead>
+    <tr><th>구성 요소</th><th>역할</th><th>코드</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>시작 화면</td><td>스플래시와 시작 화면 진입</td><td><a href="app/src/main/java/com/nuguju/kiosk/ui/home/SplashActivity.kt"><code>SplashActivity.kt</code></a>, <a href="app/src/main/java/com/nuguju/kiosk/ui/home/HomeActivity.kt"><code>HomeActivity.kt</code></a></td></tr>
+    <tr><td>주문 화면</td><td>카테고리 전환과 장바구니 표시</td><td><a href="app/src/main/java/com/nuguju/kiosk/ui/order/MainActivity.kt"><code>MainActivity.kt</code></a></td></tr>
+    <tr><td>메뉴 탐색</td><td>카테고리별 메뉴 카드</td><td><a href="app/src/main/java/com/nuguju/kiosk/ui/menu/MenuPageFragment.kt"><code>MenuPageFragment.kt</code></a></td></tr>
+    <tr><td>메뉴 데이터</td><td>메뉴명, 가격, 카테고리</td><td><a href="app/src/main/java/com/nuguju/kiosk/data/MenuCatalog.kt"><code>MenuCatalog.kt</code></a></td></tr>
+    <tr><td>장바구니·금액</td><td>장바구니 상태와 금액 계산</td><td><a href="app/src/main/java/com/nuguju/kiosk/domain/OrderCart.kt"><code>OrderCart.kt</code></a>, <a href="app/src/main/java/com/nuguju/kiosk/domain/OrderPricing.kt"><code>OrderPricing.kt</code></a></td></tr>
+    <tr><td>주문·결제</td><td>옵션, 주문 확인, 결제 UI</td><td><a href="app/src/main/java/com/nuguju/kiosk/ui/checkout/MenuOptionDialogFragment.kt"><code>MenuOptionDialogFragment.kt</code></a>, <a href="app/src/main/java/com/nuguju/kiosk/ui/checkout/CardPaymentDialogFragment.kt"><code>CardPaymentDialogFragment.kt</code></a></td></tr>
+  </tbody>
+</table>
 
 ## UI 프로토타입
 
 아래 화면은 프로젝트 당시 PowerPoint로 제작한 클릭형 UI 프로토타입입니다. 저장소의 실행 코드에서는 출처를 확인할 수 없는 메뉴·결제 이미지를 제거하고 자체 제작한 임시 벡터 리소스로 교체했습니다.
 
-| 시작 화면 | 메뉴 탐색 | 옵션 선택 |
-| --- | --- | --- |
-| ![시작 화면](docs/ui/start.png) | ![메뉴 탐색 화면](docs/ui/menu.png) | ![옵션 선택 화면](docs/ui/option.png) |
+<table align="center">
+  <thead>
+    <tr><th>시작 화면</th><th>메뉴 탐색</th><th>옵션 선택</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><img src="docs/ui/start.png" alt="시작 화면"></td><td align="center"><img src="docs/ui/menu.png" alt="메뉴 탐색 화면"></td><td align="center"><img src="docs/ui/option.png" alt="옵션 선택 화면"></td></tr>
+  </tbody>
+</table>
 
-| 장바구니 | 결제 방식 | 주문 완료 |
-| --- | --- | --- |
-| ![장바구니 화면](docs/ui/cart.png) | ![결제 방식 선택 화면](docs/ui/payment.png) | ![주문 완료 화면](docs/ui/complete.png) |
+<table align="center">
+  <thead>
+    <tr><th>장바구니</th><th>결제 방식</th><th>주문 완료</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><img src="docs/ui/cart.png" alt="장바구니 화면"></td><td align="center"><img src="docs/ui/payment.png" alt="결제 방식 선택 화면"></td><td align="center"><img src="docs/ui/complete.png" alt="주문 완료 화면"></td></tr>
+  </tbody>
+</table>
 
 프로토타입 화면에 보이는 상품·결제 이미지는 당시 UI 맥락을 설명하기 위한 화면 캡처에만 포함했으며, 원본 이미지 파일과 PowerPoint는 공개 저장소에 포함하지 않습니다.
 
@@ -74,6 +90,8 @@
 - Android XML을 이용한 키오스크 화면 구현
 - Kotlin을 이용한 화면 전환, 옵션 선택과 장바구니 동작 구현
 - NUGUJU 로고와 메뉴·결제 화면 리소스 적용
+- 화면 이동 시 선택 상태 유지, 시간 초과·결제 후 처음 화면 복귀 처리
+- 시니어 대상 키오스크 교육을 진행하고 사용 전후 설문·종이 화면 투표로 화면 기준 확정
 
 ## 포트폴리오 정리 범위
 
