@@ -146,3 +146,7 @@ Windows에서는 다음 명령으로 단위 테스트를 실행합니다.
 ## 참고 및 출처
 
 - 사업 안내: [2024 DSC공유대학 리빙랩 지원사업 안내](https://plus.cnu.ac.kr/_prog/_board/?GotoPage=21&code=sub07_0701&menu_dvs_cd=&mode=V&no=2501030&ntt_tag=&site_dvs=&site_dvs_cd=kr&skey=&sval=)
+
+---
+
+© 2024 NUGUJU 프로젝트 참여자. All rights reserved. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
