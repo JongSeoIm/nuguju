@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/XML-005FAD?style=flat-square" alt="Android XML">
   <img src="https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17">
-  <a href="https://github.com/JongSeoIm/nuguju/actions/workflows/android-ci.yml"><img src="https://github.com/JongSeoIm/nuguju/actions/workflows/android-ci.yml/badge.svg" alt="Android CI"></a>
+  <a href="https://github.com/Lahmless/nuguju/actions/workflows/android-ci.yml"><img src="https://github.com/Lahmless/nuguju/actions/workflows/android-ci.yml/badge.svg" alt="Android CI"></a>
 </p>
 
 - 진행 기간: 2024.05–2024.07
